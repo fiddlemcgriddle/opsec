@@ -1,0 +1,2 @@
+# opsec
+opsec [ C:\#.secops\ ]
